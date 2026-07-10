@@ -1,0 +1,686 @@
+/* ==========================================================================
+   RESET GENERAL Y VARIABLES DE COLOR (PET LOVE)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --cyan-brand: #00ced1;       /* Turquesa principal de marca */
+    --bg-mint-pastel: #aadfd0;   /* Fondo menta de la sección pilares */
+    --bg-light-gray: #f8fafc;    /* Gris claro secundario */
+    --dark-text: #0f172a;        /* Azul oscuro premium */
+    --slate-text: #334155;       /* Párrafos legibles */
+    --red-emergency: #dc2626;    /* Rojo vivo para la alerta */
+}
+
+body {
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   1. TOP BAR (Datos Centrados con Iconos)
+   ========================================================================== */
+.top-bar {
+    background-color: var(--cyan-brand);
+    padding: 10px 0;
+    width: 100%;
+}
+
+.top-bar-container {
+    width: 96%;           /* CORREGIDO: Expandido horizontalmente */
+    max-width: 1700px;    /* Límite amplio para evitar encierro central */
+    margin: 0 auto;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+.top-bar-contact-group {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+
+.top-bar-contact-group span {
+    color: #ffffff !important;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.top-icon {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+    margin-right: 4px;
+}
+
+.top-icon-circle-spacer { 
+    width: 35px;
+}
+
+/* ==========================================================================
+   2. MAIN HEADER & MENÚ HORIZONTAL (¡CORREGIDO: DE EXTREMO A EXTREMO!)
+   ========================================================================== */
+.main-header {
+    background-color: #ffffff;
+    width: 100%;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.header-container {
+    width: 96%;           /* CORREGIDO: Ocupa todo el ancho lateral como en tu foto */
+    max-width: 1700px;    /* Evita que se amontone en el centro */
+    margin: 0 auto;
+    height: 95px;
+    display: flex;
+    justify-content: space-between; /* Envía el logo a la izquierda y el menú a la derecha */
+    align-items: center;
+}
+
+.logo-img {
+    height: 75px;
+    width: auto;
+    display: block;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center; 
+}
+
+.navigation ul li a.nav-link {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    transition: color 0.3s ease;
+}
+
+.navigation ul li a.nav-link.active {
+    color: var(--cyan-brand);
+}
+
+.navigation ul li a.nav-link:hover {
+    color: var(--cyan-brand);
+}
+
+.search-item {
+    margin-left: 10px; 
+}
+
+.search-link {
+    color: #000000;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.search-link:hover {
+    color: var(--cyan-brand);
+}
+
+/* ==========================================================================
+   3. MARQUESINA DE EMERGENCIA
+   ========================================================================== */
+.emergency-marquee {
+    background-color: var(--red-emergency);
+    padding: 14px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.emergency-marquee p {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+/* ==========================================================================
+   4. HERO BANNER PRINCIPAL (¡CON VIDEO DE FONDO!)
+   ========================================================================== */
+.hero-banner-full {
+    width: 100%;
+    min-height: 550px; /* Altura ideal para que luzca el video en pantallas grandes */
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden; /* CLAVE: Corta cualquier parte del video que intente salirse del contenedor */
+}
+
+/* Estilos mágicos para el video de fondo */
+.hero-video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* CLAVE: Hace que el video actúe como una imagen de fondo (no se estira ni se deforma) */
+    z-index: 0; /* Lo manda al fondo absoluto por detrás de todo */
+}
+
+/* Capa oscura intermedia (Overlay) */
+.hero-full-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45); /* Un poquito más oscuro para que el texto blanco resalte perfecto sobre el video */
+    display: flex;
+    align-items: center;
+    z-index: 1; /* Por encima del video, pero por debajo del texto */
+}
+
+.hero-full-content {
+    width: 96%;        
+    max-width: 1700px;    
+    margin: 0 auto;
+    z-index: 2; /* Pone el texto y el botón al frente de todo */
+}
+
+.hero-full-content h1 {
+    font-size: 42px;
+    color: #ffffff;
+    max-width: 600px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+/* El botón turquesa reparado y con efecto hover */
+.btn-brand {
+    display: inline-block !important;
+    background-color: #00dfd3 !important; /* Turquesa de PetLove */
+    color: #ffffff !important;
+    text-decoration: none !important; /* Quita la línea de enlace */
+    padding: 13px 35px !important;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 25px !important;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0, 223, 211, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor por el botón */
+.btn-brand:hover {
+    background-color: #0b2b40 !important; /* Cambia al azul oscuro corporativo */
+    color: #ffffff !important;
+    transform: translateY(-3px); /* Pequeña elevación */
+    box-shadow: 0 6px 20px rgba(11, 43, 64, 0.4);
+}
+
+/* ==========================================================================
+   5. SECCIÓN PILARES: ¿POR QUÉ PET LOVE? (ANCHO INTEGRADO)
+   ========================================================================== */
+.pillars-section {
+    background-color: #eef1f8; 
+    padding: 60px 0; 
+    text-align: center;
+    width: 100%;
+}
+
+.section-container-brand {
+    width: 96%;           
+    max-width: 1700px;    /* Sincronizado con el resto de la web */
+    margin: 0 auto;
+}
+
+.pillars-tag-wrapper {
+    display: inline-block;
+    background-color: rgba(15, 23, 42, 0.07); 
+    padding: 6px 22px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+.pillars-subtitle {
+    display: block;
+    font-size: 16px; 
+    color: var(--dark-text); 
+    text-transform: uppercase;
+    font-weight: 800; 
+    letter-spacing: 1.5px; 
+}
+
+.pillars-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: var(--dark-text);
+}
+
+.pillars-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    width: 100%;
+}
+
+.pillar-card {
+    background-color: #ffffff; 
+    border-radius: 12px;       
+    padding: 24px 20px;        
+    flex: 1;              
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+    position: relative;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.pillar-card:hover {
+    transform: translateY(-5px);
+}
+
+.pillar-circle-cyan {
+    width: 60px; 
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--cyan-brand);
+    margin: 0 auto 18px auto;
+    
+    /* ¡Añadimos esto para centrar los nuevos iconos perfectamente! */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pillar-card h3 {
+    font-size: 19px;
+    color: var(--dark-text);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.pillar-card p {
+    font-size: 13.5px;
+    color: var(--slate-text);
+    line-height: 1.55;
+}
+
+/* ==========================================================================
+   6. SECCIÓN STAFF MÉDICO (ANCHO INTEGRADO)
+   ========================================================================== */
+.staff-premium-section {
+    padding: 80px 0;
+    background-color: #00ced1;
+    width: 100%;
+}
+
+.staff-premium-container {
+    width: 96%;
+    max-width: 1700px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center; /* Alinea verticalmente el bloque de texto con el centro de la cuadrícula */
+    gap: 60px; /* Separación elegante entre las fotos y el texto */
+}
+
+/* La caja izquierda toma el 50% del espacio disponible */
+.staff-premium-image-box {
+    flex: 1;
+    width: 50%;
+}
+
+/* LA CUADRÍCULA: 3 columnas de tamaños idénticos */
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px; /* Separación entre cada tarjeta de doctor */
+}
+
+/* Tarjeta individual de cada doctor */
+.doctor-card {
+    background-color: #f8fafc;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    transition: transform 0.3s ease;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px); /* Pequeño salto interactivo */
+}
+
+/* Configuración de las fotos para que sean redondas y uniformes */
+.doctor-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%; /* Foto completamente circular */
+    object-fit: cover; /* Evita que la foto se deforme o aplaste */
+    margin-bottom: 12px;
+    border: 3px solid var(--cyan-brand); /* Borde turquesa distintivo */
+}
+
+.doctor-card h4 {
+    font-size: 14px;
+    color: #1e293b;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.doctor-card p {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0;
+}
+
+/* La caja derecha de textos */
+.staff-premium-text-box {
+    flex: 1;
+    width: 50%;
+}
+
+/* Etiqueta superior "EQUIPO MÉDICO" ahora con fondo blanco */
+.text-wrapper .staff-tag {
+    display: inline-block;
+    background-color: #ffffff !important; /* Fondo blanco */
+    color: #0b2b40 !important; /* Texto azul oscuro corporativo para que resalte */
+    border: 1px solid #e2e8f0; /* Un borde sutil gris para que no se fusione con el fondo general */
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Sombra suave para darle volumen */
+}
+
+.text-wrapper h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #111;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.text-wrapper p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Botón "CONOCE MÁS" ahora con fondo blanco y borde blanco */
+.btn-brand-outline {
+    display: inline-block;
+    background-color: #ffffff !important; /* Fondo blanco */
+    border: 2px solid #ffffff !important; /* Borde blanco */
+    color: #0b2b40 !important; /* Texto azul oscuro corporativo */
+    text-decoration: none;
+    padding: 12px 30px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 25px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra para que se note que es un botón */
+    transition: all 0.3s ease;
+}
+
+/* Efecto hover interactivo para el nuevo botón blanco */
+.btn-brand-outline:hover {
+    background-color: #0b2b40 !important; /* Al pasar el mouse cambia al azul oscuro */
+    border-color: #0b2b40 !important;
+    color: #ffffff !important; /* El texto se vuelve blanco */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(11, 43, 64, 0.2);
+}
+
+/* Adaptabilidad para pantallas de laptops pequeñas y tablets */
+@media (max-width: 1024px) {
+    .staff-premium-container {
+        flex-direction: column-reverse; /* Pone el texto arriba y las fotos abajo en pantallas chicas */
+        gap: 40px;
+    }
+    .staff-premium-image-box, 
+    .staff-premium-text-box {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   7. FOOTER (PIE DE PÁGINA CORREGIDO)
+   ========================================== */
+.footer {
+    background-color: #ffffff; /* Aseguramos fondo blanco limpio */
+    border-top: 1px solid #e4e7eb;
+    width: 100%;
+}
+
+.footer-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 48px;
+    padding-bottom: 38px;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr 1.2fr 0.9fr;
+    gap: 40px;
+    align-items: flex-start; /* Alinea los títulos de las columnas perfectamente arriba */
+}
+
+.footer-brand img {
+    width: 200px; /* Reducimos ligeramente para que encaje como en tu referencia */
+    height: auto;
+    margin-bottom: 14px;
+    display: block;
+}
+
+/* Control absoluto del texto en el footer para evitar colores por defecto */
+.footer-brand p,
+.footer-column p,
+.footer-column a {
+    color: #555555 !important; /* Un gris neutro suave idéntico a tu imagen */
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    text-decoration: none; /* !!! CLAVE: Esto elimina el subrayado azul de los enlaces */
+    display: block;
+    transition: color 0.3s ease;
+}
+
+/* Limitamos el ancho del texto del logo para que no se desparrame hacia la derecha */
+.footer-brand p {
+    max-width: 260px; 
+    text-align: left;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    color: #000000; /* Títulos bien oscuros y marcados */
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 800;
+    text-transform: capitalize; /* Asegura un formato limpio */
+}
+
+/* Efecto hover limpio para los enlaces */
+.footer-column a:hover {
+    color: #00ced1 !important; /* Cambia al turquesa de PetLove al pasar el mouse */
+}
+
+.footer-bottom {
+    padding: 20px;
+    border-top: 1px solid #e4e7eb;
+    color: #87909b;
+    text-align: center;
+    font-size: 12px;
+    background-color: #ffffff;
+}
+
+/* ==========================================================================
+   RESPONSIVE MÓVIL TOTAL (OPTIMIZADO PARA PET LOVE INICIO)
+   ========================================================================== */
+@media (max-width: 992px) {
+    
+    /* 1. TOP BAR: Centrado y apilado para celulares */
+    .top-bar-container {
+        padding: 5px 10px;
+    }
+    
+    .top-bar-contact-group {
+        flex-direction: column;
+        gap: 6px;
+        text-align: center;
+    }
+    
+    .top-icon-circle-spacer {
+        display: none; /* Eliminamos el espacio vacío en móvil */
+    }
+
+    /* 2. MAIN HEADER Y NAVBAR: Logo arriba, menú abajo fluido */
+    .header-container {
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    .logo-img {
+        height: 55px; /* Reducción sutil del logo en celulares */
+    }
+
+    .navigation ul {
+        flex-direction: row;
+        flex-wrap: wrap; /* CLAVE: Si no caben, bajan de línea limpiamente */
+        justify-content: center;
+        gap: 12px;
+        padding: 0;
+    }
+
+    .navigation ul li a.nav-link {
+        font-size: 12px; /* Letra un poco más compacta para pantallas pequeñas */
+        letter-spacing: -0.3px;
+    }
+    
+    .search-item {
+        margin-left: 0;
+    }
+
+    /* 3. MARQUESINA DE ALERTAS */
+    .emergency-marquee p {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+    /* 4. HERO BANNER CON VIDEO: Centrado y textos legibles */
+    .hero-banner-full {
+        min-height: 400px; /* Menor altura en móvil para que no ocupe toda la pantalla */
+        text-align: center;
+    }
+
+    .hero-full-content {
+        padding: 0 20px;
+    }
+
+    .hero-full-content h1 {
+        font-size: 28px; /* Reducción drástica del título para que no se desborde */
+        margin: 0 auto 25px auto;
+        max-width: 100%;
+    }
+
+    /* 5. SECCIÓN PILARES: Cartas apiladas */
+    .pillars-title {
+        font-size: 24px;
+        padding: 0 10px;
+    }
+
+    .pillars-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 0 15px;
+    }
+    
+    .pillar-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* 6. SECCIÓN STAFF MÉDICO: Grilla de doctores adaptable */
+    .staff-premium-section {
+        padding: 50px 0;
+    }
+
+    .staff-premium-container {
+        flex-direction: column-reverse; /* Primero el texto explicativo, abajo las fotos */
+        gap: 35px;
+        padding: 0 15px;
+    }
+
+    .staff-premium-image-box, 
+    .staff-premium-text-box {
+        width: 100%;
+    }
+
+    /* Modificamos la grilla de 3 columnas a 2 columnas en móvil, y 1 en pantallas muy chicas */
+    .doctors-grid {
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); 
+        gap: 12px;
+    }
+
+    .doctor-card {
+        padding: 12px 8px;
+    }
+
+    .doctor-card img {
+        width: 70px; /* Fotos ligeramente más pequeñas */
+        height: 70px;
+    }
+    
+    .text-wrapper {
+        text-align: center; /* Centramos el bloque de texto del staff */
+    }
+
+    .text-wrapper h2 {
+        font-size: 26px;
+    }
+
+    .text-wrapper p {
+        font-size: 14px;
+    }
+
+    /* 7. FOOTER: De 4 columnas a 1 sola columna ordenada */
+    .footer-container {
+        grid-template-columns: 1fr; /* Una sola columna vertical */
+        gap: 30px;
+        text-align: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .footer-brand {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand p {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .footer-column {
+        align-items: center; /* Centra los enlaces del footer */
+    }
+
+    .footer-column h3 {
+        margin-bottom: 10px;
+    }
+}

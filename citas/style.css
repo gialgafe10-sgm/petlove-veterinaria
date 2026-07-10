@@ -1,0 +1,219 @@
+/* ==========================================
+   RESET GENERAL Y PALETA DE COLORES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+}
+
+:root {
+    --cyan-primary: #00ced1;    
+    --purple-light: #e6e6fa;    
+    --mint-green: #aadfd0;      
+    --bg-light: #f7f7f7;        
+    --neutro-gray: #4a5568;     
+    --placeholder-light: #e2e8f0; 
+}
+
+/* ==========================================
+   1. TOP BAR (Contacto Centralizado)
+   ========================================== */
+.top-bar {
+    background-color: var(--cyan-primary);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.top-bar-container {
+    width: 95%;
+    max-width: 1440px; 
+    margin: 0 auto;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 40px; 
+}
+
+.top-bar-left, .top-bar-right {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.top-bar-left span, 
+.top-bar-right span {
+    color: #ffffff !important; 
+}
+
+.icon-placeholder-inline {
+    width: 14px;
+    height: 14px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+/* ==========================================
+   2. HEADER & NAVBAR (Encaje Exacto y Limpio)
+   ========================================== */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    width: 95%;         
+    max-width: 1440px;  
+    margin: 0 auto;
+    height: 90px;       /* Ajustamos la franja blanca a una altura óptima */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;       /* Ocupa el 100% de la franja blanca sin desbordar */
+}
+
+/* Encaje exacto: controlamos el tamaño con padding interno para que nunca se salga */
+.logo-img {
+    height: 100%;       
+    width: auto;
+    display: block;
+    padding: 8px 0;     /* Margen interno para que no sature los bordes de la franja */
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;          
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.navigation ul li a:hover,
+.navigation ul li a.active {
+    color: var(--cyan-primary); 
+}
+
+.search-link {
+    display: flex;
+    align-items: center;
+}
+
+.icon-placeholder-search {
+    width: 18px;
+    height: 18px;
+    background-color: #cbd5e1;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* ==========================================
+   3. citas
+   ========================================== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    margin: 60px;
+    font-size: 60px;
+    color: #95c6b4;
+}
+
+p{
+    text-align: center;
+    margin: 60px;
+    font-size: 20px;
+}
+
+#registro{
+    width: 75%;
+    margin: auto;
+    background-color: #f1f1f7;
+    padding: 30px;
+    border-radius: 20px;
+    position: relative;
+}
+
+h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.ingreso{
+    background-color: white;
+    border-radius: 10px;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border: 2px solid #00ced1;
+    font-size: 13px;
+}
+
+table{
+    width: 40%;
+}
+
+fieldset{
+    
+    border-radius: 10px;
+    border: #000000;
+}
+
+textarea{
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #00ced1;
+    font-size: 13px;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#guardar{
+    width: 100%;
+    margin: auto;
+    color: white;
+    display: block;
+    background-color: #00ced1;
+    border-radius: 20px;
+    font-weight: bold;
+    padding: 10px;
+    transition: 1s;
+    font-size: 17px;
+}
+
+#guardar:hover {
+    cursor: pointer;
+    background-color: #108e98;
+}
+

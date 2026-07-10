@@ -1,0 +1,193 @@
+/* ==========================================
+   RESET GENERAL Y PALETA DE COLORES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #000000;
+}
+
+:root {
+    --cyan-primary: #00ced1;    
+    --purple-light: #e6e6fa;    
+    --mint-green: #aadfd0;      
+    --bg-light: #f7f7f7;        
+    --neutro-gray: #4a5568;     
+    --placeholder-light: #e2e8f0; 
+}
+
+/* ==========================================
+   1. TOP BAR (Contacto Centralizado)
+   ========================================== */
+.top-bar {
+    background-color: var(--cyan-primary);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.top-bar-container {
+    width: 95%;
+    max-width: 1440px; 
+    margin: 0 auto;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 40px; 
+}
+
+.top-bar-left, .top-bar-right {
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.top-bar-left span, 
+.top-bar-right span {
+    color: #ffffff !important; 
+}
+
+.icon-placeholder-inline {
+    width: 14px;
+    height: 14px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+/* ==========================================
+   2. HEADER & NAVBAR (Encaje Exacto y Limpio)
+   ========================================== */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    width: 95%;         
+    max-width: 1440px;  
+    margin: 0 auto;
+    height: 90px;       /* Ajustamos la franja blanca a una altura óptima */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;       /* Ocupa el 100% de la franja blanca sin desbordar */
+}
+
+/* Encaje exacto: controlamos el tamaño con padding interno para que nunca se salga */
+.logo-img {
+    height: 100%;       
+    width: auto;
+    display: block;
+    padding: 8px 0;     /* Margen interno para que no sature los bordes de la franja */
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.navigation ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 25px;          
+}
+
+.navigation ul li a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.navigation ul li a:hover,
+.navigation ul li a.active {
+    color: var(--cyan-primary); 
+}
+
+.search-link {
+    display: flex;
+    align-items: center;
+}
+
+.icon-placeholder-search {
+    width: 18px;
+    height: 18px;
+    background-color: #cbd5e1;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+/* ==========================================
+   3. LOCALES
+   ========================================== */
+h1,h2{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    margin: 60px;
+    font-size: 60px;
+    color: #95c6b4;
+}
+
+#contenedor{
+    width: 75%;
+    margin: auto;
+    display: flex;
+}
+
+img{
+    width: 100%;
+    
+}
+
+.tarjeta{
+    margin: 20px;
+    background-color: #f1f1f7;
+    border-radius: 20px;
+    transition: 1s;
+}
+
+.tarjeta h2{
+    margin: 30px 20px;
+}
+
+.tarjeta ul{
+    margin: 30px 40px;
+}
+
+.tarjeta a{
+    background-color: #00ced1;
+    color: white;
+    text-align: center;
+    font-width: bold;
+    text-decoration: none;
+    margin: 10px 70px;
+    display: block;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.tarjeta a:hover{
+    background-color: #108e90;
+}
+
+.tarjeta:hover{
+    transform: scale(1.1);
+}
+

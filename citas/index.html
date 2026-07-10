@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. BARRA SUPERIOR DE CONTACTO -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-bar-left">
+                <span class="icon-placeholder-inline"></span>
+                <span>951000544 / 945615415 / 912200254</span>
+            </div>
+            <div class="top-bar-right">
+                <span class="icon-placeholder-inline"></span>
+                <span>hola@veterinariapetloveperu.com</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. NAVEBAR (Menú de navegación principal) -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="../ELEMENTOS/imagens/logo.png" alt="Pet Love" class="logo-img">
+            </div>
+            <nav class="navigation">
+                <ul>
+                    <li><a href="#">INICIO</a></li>
+                    <li><a href="#" >SERVICIOS</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#"class="active" >LOCALES</a></li>
+                    <li><a href="#">GALERÍA DE ADOPCIÓN</a></li>
+                    <li><a href="#">STAFF MÉDICO</a></li>
+                    <li>
+                        <a href="#" class="search-link">
+                            <span class="icon-placeholder-search"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- citas -->
+
+    <h1>AGENDA TU CITA CON NOSOTROS</h1>
+
+    <p>
+        Nuestro equipo está listo para atender a tu mascota con el cuidado y profesionalismo que merece.
+        <br><br>
+        Elige la sede y coméntanos el servicio y el horario que más te convenga.
+    </p>
+
+    <form action="" id="registro">
+
+        <h2>Registro de la cita</h2>
+
+        <label for="">Sede</label>
+        <br>
+        <select name="" id="">
+            <option value="">Jesús María</option>
+            <option value="">La Molina</option>
+            <option value="">Magdalena</option>
+            <option value="">Miraflores</option>
+            <option value="">San Borja</option>
+            <option value="">Surco</option>
+        </select>
+
+        <br><br>
+
+        <input type="text" placeholder="Nombre" class="ingreso">
+        <input type="text" placeholder="Tipo de mascota" class="ingreso">
+        <input type="text" placeholder="Email" class="ingreso">
+
+        <br><br>
+
+        <table>
+            <tr>
+                <td><label for="">Edad</label></td>
+                <td><input type="number"></td>
+            </tr>
+            <tr>
+                <td><label for="">Meses o Años</label>
+                <td><input type="text" required></td></td>
+            </tr>
+        </table>
+
+        <br>
+        
+        <fieldset style="width: 150px;">
+            <legend>Sexo</legend>
+            <input type="radio" name="vsexo">Masculino <br>
+            <input type="radio" name="vsexo">Femenino <br><br>
+        </fieldset>
+
+        <label for="">Fecha de reserva</label>
+        <br>
+        <input type="date">
+
+        <br><br>
+
+        <label for="">(Opcional)</label>
+        <br>
+        <input type="file">
+
+        <br><br>
+
+        <textarea name="" id="" rows="10" placeholder="Comentarios..."></textarea>
+
+        <br><br>
+
+        <input type="button" value="Guardar" id="guardar">
+
+        <p>
+            <input type="checkbox">
+            Estoy de acuerdo con los <a href="">términos y condiciones</a>
+        </p>
+
+        <a href="../index.html">
+        <h2>Atrás</h2>
+        </a>
+
+    </form>
+
+</body>
+</html>

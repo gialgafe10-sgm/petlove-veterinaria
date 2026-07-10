@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de perros y gatos en adopción de PetLove Veterinaria y Albergue.">
+    <title>Galería de Adopción - PetLove</title>
+
+    <!-- Bootstrap local: se usa para el sistema de filas, columnas, cards y botones. -->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!-- Estilos personalizados del proyecto. -->
+    <link rel="stylesheet" href="CSS/galeria de adopción.css.css">
+</head>
+<body>
+
+    <!-- 1. BARRA SUPERIOR DE CONTACTO -->
+    <div class="top-bar">
+        <div class="top-bar-container">
+            <div class="top-contact">
+                <span class="contact-dot"></span>
+                <span>951000544 / 945615415 / 912200254</span>
+            </div>
+            <div class="top-contact email-contact">
+                <span class="contact-dot"></span>
+                <span>hola@veterinariapetloveperu.com</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. MENÚ PRINCIPAL: MISMO MENÚ ACORDADO POR EL GRUPO -->
+    <header class="main-header">
+        <div class="header-container">
+            <a class="logo" href="index.html">
+                <img src="assets/imagenes/logo.png" alt="PetLove Veterinaria y Albergue" class="logo-img">
+            </a>
+
+            <nav class="navigation" aria-label="Menú principal">
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="servicios.html">SERVICIOS</a></li>
+                    <li><a href="locales.html">LOCALES</a></li>
+                    <li><a href="adopcion.html" class="active">GALERÍA DE ADOPCIÓN</a></li>
+                    <li>
+                        <a href="#galeria" class="search-link" aria-label="Ir a la galería">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                                <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 3. PORTADA -->
+        <section class="hero-adopcion">
+            <div class="container hero-container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <p class="small-title">ADOPTA, NO COMPRES</p>
+                        <h1>Una nueva amistad puede empezar hoy</h1>
+                        <p class="hero-description">
+                            Conoce a los perros y gatos que esperan una familia responsable y un hogar para toda la vida.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#galeria" class="btn petlove-button">VER MASCOTAS</a>
+                            <a href="#proceso" class="btn outline-button">CÓMO ADOPTAR</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="hero-photo-box">
+                            <img src="assets/imagenes/luna.webp" alt="Perro esperando ser adoptado" class="img-fluid hero-photo">
+                            <div class="hero-message">
+                                <strong>Adopción responsable</strong>
+                                <span>Un compromiso para toda la vida</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. GALERÍA -->
+        <section class="gallery-section" id="galeria">
+            <div class="container">
+                <div class="gallery-heading">
+                    <div>
+                        <p class="small-title">ADOPCIÓN</p>
+                        <h2>Galería de Adopción</h2>
+                        <p>Estas mascotas ya fueron evaluadas y están listas para encontrar una familia.</p>
+                    </div>
+
+                    <!-- Enlaces simples: funcionan sin JavaScript. -->
+                    <div class="category-links" aria-label="Categorías de mascotas">
+                        <a href="#galeria" class="category-active">TODOS</a>
+                        <a href="#perros">PERROS</a>
+                        <a href="#gatos">GATOS</a>
+                    </div>
+                </div>
+
+                <h3 class="category-title" id="perros">Perros disponibles</h3>
+                <div class="row g-4 mb-5">
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/luna.webp" class="card-img-top img-fluid" alt="Luna, perrita en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Luna</h4>
+                                    <span>♀</span>
+                                </div>
+                                <p class="pet-details">1 año · Mediana · Cariñosa</p>
+                                <p class="card-text">Es sociable, tranquila y disfruta salir a caminar.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Luna" class="btn pet-card-button mt-auto">QUIERO ADOPTARLA</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/max.webp" class="card-img-top img-fluid" alt="Max, perro en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Max</h4>
+                                    <span>♂</span>
+                                </div>
+                                <p class="pet-details">3 años · Grande · Noble</p>
+                                <p class="card-text">Es obediente, afectuoso y le encanta descansar acompañado.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Max" class="btn pet-card-button mt-auto">QUIERO ADOPTARLO</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/bruno.webp" class="card-img-top img-fluid" alt="Bruno, perro en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Bruno</h4>
+                                    <span>♂</span>
+                                </div>
+                                <p class="pet-details">2 años · Mediano · Juguetón</p>
+                                <p class="card-text">Tiene mucha energía y se lleva bien con las personas.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Bruno" class="btn pet-card-button mt-auto">QUIERO ADOPTARLO</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/kira.webp" class="card-img-top img-fluid" alt="Kira, perrita en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Kira</h4>
+                                    <span>♀</span>
+                                </div>
+                                <p class="pet-details">5 años · Grande · Tranquila</p>
+                                <p class="card-text">Es paciente, leal y busca un hogar tranquilo.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Kira" class="btn pet-card-button mt-auto">QUIERO ADOPTARLA</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <h3 class="category-title" id="gatos">Gatos disponibles</h3>
+                <div class="row g-4">
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/mia.webp" class="card-img-top img-fluid" alt="Mía, gata en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Mía</h4>
+                                    <span>♀</span>
+                                </div>
+                                <p class="pet-details">2 años · Mediana · Curiosa</p>
+                                <p class="card-text">Es independiente, limpia y muy cariñosa cuando toma confianza.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Mía" class="btn pet-card-button mt-auto">QUIERO ADOPTARLA</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/simba.webp" class="card-img-top img-fluid" alt="Simba, gato en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Simba</h4>
+                                    <span>♂</span>
+                                </div>
+                                <p class="pet-details">1 año · Pequeño · Mimoso</p>
+                                <p class="card-text">Le gustan los juguetes y dormir cerca de las personas.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Simba" class="btn pet-card-button mt-auto">QUIERO ADOPTARLO</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/nube.webp" class="card-img-top img-fluid" alt="Nube, gata en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Nube</h4>
+                                    <span>♀</span>
+                                </div>
+                                <p class="pet-details">3 años · Mediana · Tranquila</p>
+                                <p class="card-text">Es dulce, serena y disfruta descansar en lugares cómodos.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Nube" class="btn pet-card-button mt-auto">QUIERO ADOPTARLA</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4 col-xl-3">
+                        <article class="card pet-card h-100">
+                            <div class="pet-image-container">
+                                <img src="assets/imagenes/milo.webp" class="card-img-top img-fluid" alt="Milo, gatito en adopción">
+                                <span class="status-badge">DISPONIBLE</span>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <div class="pet-card-title">
+                                    <h4 class="card-title">Milo</h4>
+                                    <span>♂</span>
+                                </div>
+                                <p class="pet-details">2 meses · Pequeño · Tierno</p>
+                                <p class="card-text">Necesita una familia paciente que pueda cuidarlo con mucho amor.</p>
+                                <a href="mailto:hola@veterinariapetloveperu.com?subject=Adopción%20de%20Milo" class="btn pet-card-button mt-auto">QUIERO ADOPTARLO</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROCESO DE ADOPCIÓN -->
+        <section class="process-section" id="proceso">
+            <div class="container">
+                <div class="text-center process-heading">
+                    <p class="small-title">ADOPCIÓN RESPONSABLE</p>
+                    <h2>¿Cómo adoptar?</h2>
+                    <p>El proceso es sencillo, pero busca asegurar el bienestar de cada mascota.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="process-card h-100">
+                            <span class="step-number">1</span>
+                            <h3>Conoce la galería</h3>
+                            <p>Revisa las características de los perros y gatos disponibles.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="process-card h-100">
+                            <span class="step-number">2</span>
+                            <h3>Contáctanos</h3>
+                            <p>Escríbenos indicando el nombre de la mascota que elegiste.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="process-card h-100">
+                            <span class="step-number">3</span>
+                            <h3>Entrevista</h3>
+                            <p>Conversaremos contigo para conocer el espacio y cuidado que recibirá.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <div class="process-card h-100">
+                            <span class="step-number">4</span>
+                            <h3>Nuevo hogar</h3>
+                            <p>Al finalizar la evaluación, podrás darle la bienvenida a casa.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. LLAMADO FINAL -->
+        <section class="help-section">
+            <div class="container">
+                <div class="help-box">
+                    <div class="help-logo">
+                        <img src="assets/imagenes/logo.png" alt="PetLove">
+                    </div>
+                    <div class="help-text">
+                        <p class="small-title">TAMBIÉN PUEDES AYUDAR</p>
+                        <h2>¿Aún no puedes adoptar?</h2>
+                        <p>Puedes colaborar difundiendo nuestros casos o donando alimento para el albergue.</p>
+                    </div>
+                    <a href="mailto:hola@veterinariapetloveperu.com?subject=Quiero%20ayudar%20a%20PetLove" class="btn help-button">QUIERO AYUDAR</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="assets/imagenes/logo.png" alt="PetLove">
+                <p>Veterinaria y albergue comprometido con el bienestar animal.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Enlaces</h3>
+                <a href="servicios.html">Servicios</a>
+                <a href="locales.html">Locales</a>
+                <a href="adopcion.html">Adopciones</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <p>951000544</p>
+                <p>hola@veterinariapetloveperu.com</p>
+                <p>Lima, Perú</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Horario</h3>
+                <p>Lunes a sábado</p>
+                <p>9:00 a. m. - 7:00 p. m.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">PetLove Veterinaria y Albergue · Proyecto académico 2026</div>
+    </footer>
+
+</body>
+</html>
